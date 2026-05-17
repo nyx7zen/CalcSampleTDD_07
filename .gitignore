@@ -1,0 +1,6 @@
+build/
+*.gcda
+*.gcno
+lcov.info
+*.exe
+.vscode/
